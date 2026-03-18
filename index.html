@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Green Zoo</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f2f4f7;
+    color:#333;
+}
+
+header{
+    background:#1f6f43;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#257c4c;
+    padding:10px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.page{
+    display:none;
+    padding:20px;
+}
+
+
+.page:target{
+    display:block;
+}
+
+body:not(:has(:target)) #home{
+    display:block;
+}
+
+h2{
+    text-align:center;
+    color:#1f6f43;
+}
+
+.animal-box{
+    display:flex;
+    background:white;
+    margin-bottom:20px;
+    overflow:hidden;
+}
+
+.animal-box img{
+    width:300px;
+    height:200px;
+    object-fit:cover;
+}
+
+.animal-details{
+    padding:15px;
+}
+
+.animal-details h3{
+    margin-top:0;
+    color:#1f6f43;
+}
+
+.info{
+    font-weight:bold;
+}
+
+#contact{
+    text-align:center;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Green Zoo</h1>
+<p>Wildlife Conservation & Education</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#collection">Animal Collection</a>
+<a href="#animals">Animals</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div id="home" class="page">
+
+<h2><u>Welcome to Green Zoo</u></h2>
+
+<p>
+Green Zoo is a place where you can see different types of wild animals 
+and learn about nature and wildlife protection.
+</p>
+
+<h3>About Our Animals</h3>
+<p>
+Our zoo has many animals from forests, grasslands, rivers, and mountains.
+Some animals are herbivores, some are carnivores, and some are omnivores.
+Each animal plays an important role in nature.
+</p>
+
+<h3>Conservation</h3>
+<p>
+We support wildlife conservation and help protect endangered animals.
+We teach people how to take care of nature and animals.
+</p>
+
+<h3>Education</h3>
+<p>
+Students and families can visit our zoo to learn about animals.
+We provide simple information boards and guided tours for learning.
+</p>
+
+</div>
+
+<div id="collection" class="page">
+
+<h2><u>Animal Collection</u></h2>
+
+<ul>
+<li>Lion</li>
+<li>Elephant</li>
+<li>Tiger</li>
+<li>Giraffe</li>
+<li>Zebra</li>
+<li>Bear</li>
+<li>Kangaroo</li>
+<li>Panda</li>
+<li>Wolf</li>
+<li>Deer</li>
+<li>Monkey</li>
+<li>Crocodile</li>
+</ul>
+
+</div>
+
+<div id="animals" class="page">
+
+<h2><u>Our Animals</u></h2>
+
+<div class="animal-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/7/73/Lion_waiting_in_Namibia.jpg">
+<div class="animal-details">
+<h3>Lion</h3>
+<p><span class="info">Diet:</span> Carnivore</p>
+<p><span class="info">Lifespan:</span> 10-14 years</p>
+<p>The lion is known as the king of the jungle and lives in groups called prides.Lions are powerful social animals living in prides. They are apex predators and play a key role in maintaining ecosystem balance.</p>
+</div>
+</div>
+
+<div class="animal-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/3/37/African_Bush_Elephant.jpg">
+<div class="animal-details">
+<h3>Elephant</h3>
+<p><span class="info">Diet:</span> Herbivore</p>
+<p><span class="info">Lifespan:</span> 60-70 years</p>
+<p>Elephants are intelligent animals known for their strong memory and social bonds.Elephants are intelligent, social animals with strong memory. They help ecosystems by spreading seeds and creating water paths.</p>
+</div>
+</div>
+
+<div class="animal-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/5/56/Tiger.50.jpg">
+<div class="animal-details">
+<h3>Tiger</h3>
+<p><span class="info">Diet:</span> Carnivore</p>
+<p><span class="info">Lifespan:</span> 12-15 years</p>
+<p>Tigers are solitary animals and each tiger has unique stripe patterns.Tigers are solitary carnivores with unique stripes. They are strong hunters and an important symbol of wildlife conservation.</p>
+</div>
+</div>
+
+<div class="animal-box">
+<img src="https://www.worldatlas.com/upload/cf/93/4b/shutterstock-1385689649.jpg">
+<div class="animal-details">
+<h3>Giraffe</h3>
+<p><span class="info">Diet:</span> Herbivore</p>
+<p><span class="info">Lifespan:</span> 25 years</p>
+<p>Giraffes are the tallest land animals. Their long necks help them feed on tall trees and detect predators early.</p>
+</div>
+</div>
+
+<div class="animal-box">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Equus_zebra_hartmannae_-_Etosha_2015.jpg/250px-Equus_zebra_hartmannae_-_Etosha_2015.jpg">
+<div class="animal-details">
+<h3>Zebra</h3>
+<p><span class="info">Diet:</span> Herbivore</p>
+<p><span class="info">Lifespan:</span> 20-30 years</p>
+<p>Zebras are known for their black and white striped patterns,which help confuse predators and improve survival.</p>
+</div>
+</div>
+
+</div>
+
+<div id="contact" class="page">
+
+<h2><u>Contact Us</u></h2>
+<p><strong>Green Zoo</strong></p>
+<p>Email: greenzoo@gmail.com</p>
+<p>Phone: +91 98765 43210</p>
+<p>Location: Green Road, Nature City, India</p>
+
+</div>
+
+</body>
+</html>
